@@ -1,5 +1,21 @@
 [
   {
+    "title": "Seeing Through the Feet: Vision-Supervised Proprioceptive Terrain Physics Under Occlusion",
+    "authors": "Fatemeh Alvankarian, Samarth Chopra, Juan Esteban Carlier Blanco, Owen M. Hoffman, Jianyu An, Jing Liang, Dinesh Manocha",
+    "venue": "arXiv 2026",
+    "topics": ["navigation"],
+    "thumbnail": {"src": "assets/gallery/visprophys.png"},
+    "links": {"Webpage": "https://faalvn.github.io/VisPro-Phys/", "Paper": "https://arxiv.org/abs/2611.36777"}
+  },
+  {
+    "title": "Splatblox: Traversability-Aware Gaussian Splatting for Outdoor Robot Navigation",
+    "authors": "Samarth Chopra, Jing Liang, Gershom Seneviratne, Yonghan Lee, Jaehoon Choi, Jianyu An, Stephen Cheng, Dinesh Manocha",
+    "venue": "RA-L 2026",
+    "topics": ["navigation"],
+    "thumbnail": {"src": "https://splatblox.github.io/static/images/overview_compressed-1.png"},
+    "links": {"Webpage": "https://splatblox.github.io/", "Paper": "https://arxiv.org/abs/2511.18525"}
+  },
+  {
     "title": "OpenVO: Open-World Visual Odometry with Temporal Dynamics Awareness",
     "authors": "Phuc D.A. Nguyen, Anh N. Nhu, Ming C. Lin",
     "venue": "CVPR 2026",
@@ -102,14 +118,6 @@
     "topics": ["physics"],
     "thumbnail": {"src": "https://arxiv.org/html/2511.18373v2/teaser.png"},
     "links": {"Webpage": "https://openaccess.thecvf.com/content/CVPR2026F/html/Wu_MASS_Motion-Aware_Spatial-temporal_Grounding_for_Physics_Reasoning_and_Comprehension_in_CVPRF_2026_paper.html", "Paper": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Wu_MASS_Motion-Aware_Spatial-temporal_Grounding_for_Physics_Reasoning_and_Comprehension_in_CVPRF_2026_paper.pdf"}
-  },
-  {
-    "title": "Splatblox: Traversability-Aware Gaussian Splatting for Outdoor Robot Navigation",
-    "authors": "Samarth Chopra, Jing Liang, Gershom Seneviratne, Yonghan Lee, Jaehoon Choi, Jianyu An, Stephen Cheng, Dinesh Manocha",
-    "venue": "ICRA 2026",
-    "topics": ["navigation"],
-    "thumbnail": {"src": "https://splatblox.github.io/static/images/overview_compressed-1.png"},
-    "links": {"Webpage": "https://splatblox.github.io/", "Paper": "https://arxiv.org/abs/2511.18525"}
   },
   {
     "title": "Inst4DGS: Instance-Decomposed 4D Gaussian Splatting with Multi-Video Label Permutation Learning",
